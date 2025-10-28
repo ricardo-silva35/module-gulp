@@ -1,0 +1,1 @@
+function ಠ_ಠ105(n,d){return n+d}console.log(ಠ_ಠ105(23,6)),module.ಠ_ಠ106=ಠ_ಠ105;
